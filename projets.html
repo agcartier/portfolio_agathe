@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bienvenue</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:rgb(255, 255, 255);
+    color:rgb(50,6,85);
+    font-family:Georgia, 'Times New Roman', serif;
+}
+
+/* Navigation */
+
+nav{
+    padding:40px 8%;
+}
+
+.back{
+    text-decoration:none;
+    color:rgb(50,6,85);
+    transition:.3s;
+}
+
+.back:hover{
+    background:rgb(50,6,85);
+    color:white;
+}
+
+/* Hero */
+
+.hero{
+    padding:100px 8%;
+}
+
+.project-number{
+    letter-spacing:5px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:clamp(4rem,10vw,9rem);
+    line-height:.9;
+    margin-bottom:25px;
+}
+
+.hero p{
+    max-width:600px;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+/* Image principale */
+
+.cover{
+    width:84%;
+    margin:0 auto 120px;
+}
+
+.cover img{
+    width:100%;
+    height:80vh;
+    object-fit:cover;
+}
+
+/* Description */
+
+.content{
+    width:84%;
+    margin:auto;
+    padding-bottom:120px;
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:100px;
+}
+
+.text{
+    line-height:2;
+    font-size:1.1rem;
+}
+
+.info{
+    border-left:1px solid rgba(50,6,85,.2);
+    padding-left:40px;
+}
+
+.info h3{
+    margin-bottom:20px;
+}
+
+.info p{
+    margin-bottom:10px;
+}
+
+/* Galerie */
+
+.gallery{
+
+    width:84%;
+    margin:0 auto 150px;
+
+    display:grid;
+
+    grid-template-columns:
+        1.5fr 1fr 1fr;
+
+    grid-template-rows:
+        300px
+        300px
+        350px;
+
+    gap:15px;
+}
+
+.gallery img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    filter:grayscale(100%);
+
+    transition:.5s;
+}
+
+.gallery a{
+    display:block;
+    width:100%;
+    height:100%;
+}
+
+.gallery img:hover{
+
+    filter:grayscale(0%);
+    transform:scale(1.02);
+}
+
+/* Position des images */
+
+.img1{
+    grid-column:1 / 3;
+    grid-row:1;
+}
+
+.img2{
+    grid-column:3;
+    grid-row:1 / 3;
+}
+
+.img3{
+    grid-column:1;
+    grid-row:2;
+}
+
+.img4{
+    grid-column:2;
+    grid-row:2;
+}
+
+.img5{
+    grid-column:1;
+    grid-row:3;
+}
+
+.img6{
+    grid-column:2 / 4;
+    grid-row:3;
+}
+
+/* Projet suivant */
+
+.next{
+    width:84%;
+    margin:auto;
+    padding-bottom:120px;
+    text-align:right;
+}
+
+.next a{
+    text-decoration:none;
+    color:rgb(50,6,85);
+    font-size:2rem;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:rgba(50,6,85,.5);
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.content{
+    grid-template-columns:1fr;
+}
+
+.gallery{
+
+    grid-template-columns:1fr;
+    grid-template-rows:auto;
+}
+
+.gallery img{
+    height:350px;
+}
+
+.hero h1{
+    font-size:4rem;
+}
+
+}
+
+
+</style>
+</head>
+
+<body>
+
+	<nav>
+
+		<a href="index.html" class="back">
+		RETOUR
+		</a>
+
+	</nav>
+
+	<section class="hero">
+
+		<h1>
+	Bienvenue ! 
+		</h1>
+
+	</section>
+
+		<section class="cover">
+
+		<img src="portfolio_images/big_face copie.jpg" alt="Image principale">
+
+	</section>
+
+	<section class="content">
+
+	<div class="text">
+
+		<p>
+		Bienvenue sur mon portfolio qui regroupe une séléction de 6 projets réalisés durant ma deuxième année d'apprentissage à l'Eracom. 
+		</p>
+
+		<br>
+
+		<p>
+		Vous retrouverez des identités de marques, des affiches, une newsletter ainsi qu'une interprétation abstraite d'un poème. 
+		</p>
+
+		<br>
+
+		<p>
+	    Je m'appelle Agathe Cartier, j'ai actuellement 18ans et je termine mon apprentissage dans deux ans. J'aime beaucoup les grenouilles, c'est pour cela qu'une belle photo d'amphibien vous accueille ci-dessus. À la suite de mon CFC, je souhaite partir en Corée du Sud pour réaliser un semestre supplémentaire dans le but d'étayer mon expérience professionnelle, culturelle et d'améliorer mon coréen. J'aime écrire et rêve de pouvoir vivre de mon univers narratif. Ambitieuse et passionnée, j'espère pouvoir donner vie à mes projets personnels divers ainsi que ceux des autres. 
+		</p>
+
+	</div>
+
+		<div class="info">
+
+		<br>
+		<h3>ANNÉE</h3>
+		<p>2026</p>
+
+		</div>
+
+	</section>
+
+<section class="gallery">
+
+    <a href="affiche1.html" class="img1">
+        <img src="portfolio_images/MENU_COMPLET copie.jpg" alt="">
+    </a>
+
+    <a href="affiche2.html" class="img2">
+        <img src="portfolio_images/Cartier_A_TiinaPro_Specimen copie.jpg" alt="">
+    </a>
+
+    <a href="affiche3.html" class="img3">
+        <img src="portfolio_images/mockup_cartes copie.jpg" alt="">
+    </a>
+
+    <a href="affiche4.html" class="img4">
+        <img src="portfolio_images/Ladybird_01 copie.jpg" alt="">
+    </a>
+
+    <a href="affiche5.html" class="img5">
+        <img src="portfolio_images/poème12 copie.jpg" alt="">
+    </a>
+
+    <a href="affiche6.html" class="img6">
+        <img src="portfolio_images/GR441_Agathe_ETMLPSPS_AffichesA1 (glissés).jpg" alt="">
+    </a>
+
+</section>
+
+
+</body>
+</html>

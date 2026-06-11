@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio</title>
+
+<style>
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color:rgb(50, 6, 85);
+    overflow-x:hidden;
+}
+
+/* NAVIGATION  */
+
+nav{
+    width:100%;
+    top:0;
+    left:0;
+    z-index:999;
+    padding:30px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:1rem;
+    letter-spacing:5px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav a{
+    text-decoration:none;
+    color:rgb(50, 18, 87);
+    font-size:.9rem;
+    letter-spacing:2px;
+}
+
+/* HERO aoge 1 */
+
+.hero{
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-bg{
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(
+    rgba(89, 45, 160, 0.5),
+    rgba(255, 255, 255, 0.7)),
+    url("hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    height:100%;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding-left:8%;
+}
+
+.small-title{
+    color:#000000;
+    letter-spacing:10px;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:clamp(1rem,3vw,11rem);
+    line-height:.85;
+    font-weight:900;
+}
+
+
+
+/* titre */
+
+.big-title{
+    font-size:clamp(3rem,8vw,7rem);
+    margin-bottom:50px;
+    font-weight:900;
+}
+
+
+</style>
+</head>
+<body>
+
+    <nav>
+
+        <div class="logo">
+        PORTFOLIO
+        </div>
+
+        <ul>
+        <li><a href="projets.html">PROJETS</a></li>
+        </ul>
+
+        <ul>
+        <li><a href="apropos.html">À PROPOS</a></li>
+    </nav>
+
+<section class="hero">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+
+    <div class="small-title">
+    ERACOM PORTFOLIO 2026
+    </div>
+
+        <h1>
+        Agathe Cartier
+        </h1>
+
+    </div>
+
+    <div class="scroll">
+    PROJETS ↓
+    </div>
+</section>
